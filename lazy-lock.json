@@ -72,6 +72,6 @@
   "trouble.nvim": { "branch": "main", "commit": "2013559c707ee997a205b29fb21cdde058bb9ad7" },
   "venv-selector.nvim": { "branch": "main", "commit": "cc4bb3975de8835291f9bb45889e96c6b2795fc4" },
   "vim-abolish": { "branch": "master", "commit": "dcbfe065297d31823561ba787f51056c147aa682" },
-  "vim-uefi": { "branch": "master", "commit": "b4c49fe8163f58b5c2c846de2df8475672517bd6" },
+  "vim-uefi": { "branch": "master", "commit": "e08018c2ca665d464dc20714ea1abdbcbf497333" },
   "which-key.nvim": { "branch": "main", "commit": "fcbf4eea17cb299c02557d576f0d568878e354a4" }
 }
