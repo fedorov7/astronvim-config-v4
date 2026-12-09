@@ -29,7 +29,7 @@ select the Python environment with `<Space>lv`. Formatting remains explicit.
 | `<Space>a<Enter>` | Generate documentation for the current syntax node |
 | `<Tab>` | Open/close Oil file browser |
 | `<Space>lv` | Select Python virtual environment |
-| `:Neotest` | Inspect available test commands |
+| `<Space>Tt` / `<Space>T<Enter>` | Run nearest test / toggle test summary |
 | `<F4>` (C/C++) | Run KSS macro replacement |
 
 The YAML pack adds schema-aware completion and diagnostics for configuration
