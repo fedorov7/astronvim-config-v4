@@ -1,7 +1,8 @@
 # AstroNvim systems development configuration
 
 AstroNvim 6 configuration for C/C++, Rust, Python, Lua, firmware, and DevOps.
-Requires Neovim 0.11+ (tested with 0.12.7), Git, a C compiler, and Tree-sitter CLI.
+The tracked plugin lockfile requires Neovim 0.12+ (tested with 0.12.7),
+Git, a C compiler, and Tree-sitter CLI.
 Mason manages language servers, formatters and debug adapters; install Rust's
 `rust-analyzer` with `rustup component add rust-analyzer`.
 
