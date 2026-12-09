@@ -21,6 +21,7 @@ return {
     diagnostics = {
       virtual_text = true,
       underline = true,
+      severity_sort = true,
     },
     -- vim options can be configured here
     options = {
@@ -72,6 +73,7 @@ return {
         ["gp"] = { '"+p', desc = "Paste from system clipboard" },
         ["gP"] = { '"+P', desc = "Paste from system clipboard" },
         -- git-blame
+        ["<Leader>M"] = { desc = "Tasks" },
         ["<leader>gg"] = { "<cmd>GitBlameToggle<cr>", desc = "Toggle git blame" },
         ["<leader>gx"] = { "<cmd>GitBlameCopyFileURL<cr>", desc = "Copy current line remote url to clipboard" },
       },
